@@ -1,0 +1,22 @@
+# Node.js
+node_modules/
+.env
+npm-debug.log*
+
+# React Build Output
+build/
+dist/
+.env.local
+
+# IDE and Editor Specific
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs and Temporary Files
+logs/
+*.log
+coverage/
+*.swp
+*.swo
